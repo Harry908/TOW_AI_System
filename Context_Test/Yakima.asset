@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d013b14bd2856bb45ab4b0e0be16c925, type: 3}
+  m_Name: Yakima
+  m_EditorClassIdentifier: 
+  id: yakima
+  description: Yakima is a city in south-central Washington, known for its fertile
+    valley and thriving agricultural industry, particularly its production of apples,
+    cherries, and hops. It's also recognized for outdoor recreation opportunities
+    along the Yakima River and for hosting annual events like the Fresh Hop Ale Festival.
+    The city, with a population of around 96,000, is the county seat of Yakima County
+    and the 11th largest city in Washington.
